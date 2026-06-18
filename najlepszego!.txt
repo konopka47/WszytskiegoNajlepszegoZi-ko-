@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dla Martyny! ❤️</title>
+    
+    <!-- Ładowanie nowoczesnych czcionek z Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Ładowanie Tailwind CSS dla nowoczesnego układu graficznego -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #030303;
+        }
+
+        /* Ozdobna czcionka nagłówka z neonowym efektem */
+        .romantic-title {
+            font-family: 'Great Vibes', cursive;
+            text-shadow: 0 0 20px rgba(236, 72, 153, 0.4);
+        }
+
+        /* Efekt pulsującej różowej poświaty w tle */
+        .glow-bg {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(236, 72, 153, 0.15) 0%, rgba(0,0,0,0) 70%);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            pointer-events: none;
+            animation: pulseGlow 8s infinite ease-in-out;
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% {
+                width: 300px;
+                height: 300px;
+                opacity: 0.8;
+            }
+            50% {
+                width: 450px;
+                height: 450px;
+                opacity: 1;
+            }
+        }
+
+        /* Stylizacja i poświata dla odtwarzacza wideo */
+        .premium-shadow {
+            box-shadow: 0 0 40px rgba(236, 72, 153, 0.2), 
+                        0 0 100px rgba(168, 85, 247, 0.1);
+            border: 1px solid rgba(235, 72, 153, 0.25);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-4 md:p-8 overflow-x-hidden relative">
+
+    <!-- Efekty świetlne w tle -->
+    <div class="glow-bg"></div>
+    <div class="absolute top-10 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 bg-gradient-to-r from-pink-500/5 to-purple-500/5 blur-3xl rounded-full pointer-events-none z-0"></div>
+
+    <!-- Główna zawartość strony (wycentrowana) -->
+    <div class="relative z-10 w-full max-w-2xl flex flex-col items-center text-center">
+        
+        <!-- Sekcja nagłówka -->
+        <header class="mb-8 md:mb-10">
+            <h1 class="romantic-title text-5xl sm:text-6xl md:text-7xl text-pink-500 mb-4 select-none">
+                Wszystkiego najlepszego, Martyna!
+            </h1>
+            <p class="text-gray-400 text-sm sm:text-base md:text-lg font-light tracking-wide max-w-md mx-auto">
+                Spełnienia marzeń, góry hajsu i nigdy niekończącego się piwa! 🍻 ✨
+            </p>
+        </header>
+
+        <!-- Odtwarzacz wideo zoptymalizowany pod pionowy format telefonu (9:16) -->
+        <main class="w-full">
+            <div class="premium-shadow rounded-2xl overflow-hidden bg-black/40 backdrop-blur-md p-1 md:p-2 transition-transform duration-500 hover:scale-[1.01]">
+                <div class="rounded-xl overflow-hidden aspect-[9/16] max-h-[70vh] mx-auto bg-neutral-950 flex items-center justify-center">
+                    <!-- Filmik pobierany z pliku o nazwie stolat.mp4 -->
+                    <video class="w-full h-full object-cover" controls preload="auto">
+                        <source src="stolat.mp4" type="video/mp4">
+                        Twoja przeglądarka nie obsługuje odtwarzacza wideo.
+                    </video>
+                </div>
+            </div>
+        </main>
+
+        <!-- Stopka -->
+        <footer class="mt-8 text-xs text-neutral-600 select-none">
+            NA ZAWSZE MAŁOLAT! ❤️
+        </footer>
+        
+    </div>
+
+</body>
+</html>
